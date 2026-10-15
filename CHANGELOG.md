@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.1] - 2026-10-15
+
+- Resume increasing release versions above the highest existing v1.x tag after the 0.2.1 version regression.
+- Synchronize package metadata and installation documentation with v1.0.1; preserve all existing tags and historical changelog entries.
+
 ## [0.2.0] - 2026-06-06
 
 - Added ConfigBase and automatic config discovery.
