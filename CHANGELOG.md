@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — AI-ready integration
+
+- Declare `com.cysharp.unitask` for self-contained runtime/sample integration.
+
 ## [1.0.1] - 2026-10-15
 
 - Resume increasing release versions above the highest existing v1.x tag after the 0.2.1 version regression.

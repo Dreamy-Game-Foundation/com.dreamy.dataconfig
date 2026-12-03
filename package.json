@@ -1,6 +1,6 @@
 {
   "name": "com.dreamy.dataconfig",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "Dreamy Data Config",
   "description": "Typed, read-only JSON configuration tables with validation and pluggable sources.",
   "unity": "6000.0",
@@ -10,7 +10,8 @@
     "name": "Dreamy Game Studio"
   },
   "dependencies": {
-    "com.unity.nuget.newtonsoft-json": "3.2.1"
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.cysharp.unitask": "2.5.10"
   },
   "keywords": [
     "config",
